@@ -4,18 +4,51 @@ body {
     background-color: #f0f2f5;
 }
 
-header {
+.topbar {
     background-color: #fff;
     padding: 1rem;
     border-bottom: 1px solid #ddd;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.topbar .logo {
+    margin: 0;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: inherit;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
     align-items: center;
 }
 
-header h1 {
-    margin: 0;
-    font-size: 1.5rem;
+.menu a {
+    color: #333;
+    text-decoration: none;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+}
+
+.menu a.active,
+.menu a:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.upload-btn {
+    background-color: #28a745;
+    color: #fff !important;
+}
+
+.upload-btn:hover {
+    background-color: #1e7e34;
 }
 
 .masonry {
@@ -34,10 +67,29 @@ header h1 {
     box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
 }
 
-.post img {
-    max-width: 100%;
+.post img,
+.post video {
+    width: 100%;
     height: auto;
     border-radius: 8px;
+}
+
+.post .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5rem;
+}
+
+.post .meta button {
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+}
+
+.post .meta button:hover {
+    text-decoration: underline;
 }
 
 footer {
@@ -46,4 +98,11 @@ footer {
     margin-top: 2rem;
     background-color: #fff;
     border-top: 1px solid #ddd;
+}
+
+@media (max-width: 600px) {
+    .menu {
+        flex-direction: column;
+        align-items: flex-start;
+    }
 }
