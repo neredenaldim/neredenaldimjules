@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gönderi Ekle - Nereden Aldım</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1><a href="index.html" class="logo">Nereden Aldım</a></h1>
+    </header>
+    <main class="login-container">
+        <form class="login-form" id="upload-form">
+            <h2>Yeni Gönderi</h2>
+            <div class="form-group">
+                <label for="media">Fotoğraf veya Video</label>
+                <input type="file" id="media" name="media" accept="image/*,video/*" required>
+            </div>
+            <div class="form-group">
+                <label for="product-link">Ürün Linki</label>
+                <input type="url" id="product-link" name="product-link" placeholder="https://" required>
+            </div>
+            <div class="form-group">
+                <label for="description">Açıklama</label>
+                <textarea id="description" name="description" rows="3" required></textarea>
+            </div>
+            <button type="submit">Paylaş</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2024 Nereden Aldım</p>
+    </footer>
+    <script>
+    document.getElementById('upload-form').addEventListener('submit', function(e){
+        e.preventDefault();
+        alert('Gönderi başarıyla eklendi (demo)');
+        window.location.href = 'index.html';
+    });
+    </script>
+</body>
+</html>
