@@ -12,7 +12,7 @@
         <h1><a href="index.html" class="logo">Nereden Aldım</a></h1>
     </header>
     <main class="login-container">
-        <form class="login-form">
+        <form class="login-form" id="login-form">
             <h2>Üye Girişi</h2>
             <div class="form-group">
                 <label for="username">Kullanıcı Adı</label>
@@ -29,5 +29,22 @@
     <footer>
         <p>&copy; 2024 Nereden Aldım</p>
     </footer>
+    <script>
+    document.getElementById('login-form').addEventListener('submit', async e => {
+        e.preventDefault();
+        const username = document.getElementById('username').value;
+        const password = document.getElementById('password').value;
+        const res = await fetch('/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ username, password })
+        });
+        if (res.ok) {
+            window.location.href = '/panel';
+        } else {
+            alert('Giriş başarısız');
+        }
+    });
+    </script>
 </body>
 </html>
