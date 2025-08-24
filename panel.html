@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel - Nereden Aldım</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1><a href="index.html" class="logo">Nereden Aldım</a></h1>
+    </header>
+    <main class="login-container">
+        <form class="login-form" id="cred-form">
+            <h2>API Bilgileri</h2>
+            <div class="form-group">
+                <label for="trendyol">Trendyol API Anahtarı</label>
+                <input type="text" id="trendyol" name="trendyol">
+            </div>
+            <div class="form-group">
+                <label for="hepsiburada">Hepsiburada API Anahtarı</label>
+                <input type="text" id="hepsiburada" name="hepsiburada">
+            </div>
+            <div class="form-group">
+                <label for="amazon">Amazon API Anahtarı</label>
+                <input type="text" id="amazon" name="amazon">
+            </div>
+            <button type="submit">Kaydet ve Başlat</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2024 Nereden Aldım</p>
+    </footer>
+    <script src="panel.js"></script>
+</body>
+</html>
